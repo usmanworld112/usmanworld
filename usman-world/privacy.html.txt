@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Privacy Policy — Usman World</title>
+  <meta name="description" content="Privacy policy for Usman World."/>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">Usman World</a>
+    </div>
+  </header>
+
+  <main class="container single-post">
+    <article>
+      <h1>Privacy Policy</h1>
+      <p>Effective date: <strong>September 1, 2025</strong></p>
+
+      <h2>Information we collect</h2>
+      <p>We may collect personal information you voluntarily provide (email/contact form). We also use cookies and third-party services (like Google Analytics and Google AdSense) that collect information automatically.</p>
+
+      <h2>Use of information</h2>
+      <p>To respond to inquiries, improve the site, and deliver ads via third parties (e.g., Google). We do not sell your personal information.</p>
+
+      <h2>Third-party services</h2>
+      <p>We may use Google AdSense and analytics. Please review their privacy policies for details.</p>
+
+      <h2>Contact</h2>
+      <p>For privacy concerns: <a href="mailto:privacy@yourdomain.com">privacy@yourdomain.com</a></p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Usman World</p>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

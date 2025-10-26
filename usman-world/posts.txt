@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>How to create a simple logo — Usman World</title>
+  <meta name="description" content="Step-by-step beginner's guide to designing a logo using free tools.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"BlogPosting",
+    "headline":"How to create a simple logo",
+    "image":["https://yourdomain.com/assets/sample-thumb.jpg"],
+    "datePublished":"2025-09-01",
+    "author":{"@type":"Person","name":"Muhammad Usman Shahid"},
+    "publisher":{"@type":"Organization","name":"Usman World","logo":{"@type":"ImageObject","url":"https://yourdomain.com/favicon.svg"}},
+    "description":"Beginner guide to create a simple logo with free online tools."
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">Usman World</a>
+      <nav class="main-nav" aria-label="Main">
+        <a href="/">Home</a>
+        <a href="/about.html">About</a>
+        <a href="/contact.html">Contact</a>
+      </nav>
+      <button id="menu-toggle-2" class="menu-toggle">☰</button>
+    </div>
+  </header>
+
+  <main class="container single-post">
+    <article>
+      <h1>How to create a simple logo (step-by-step)</h1>
+      <p class="post-meta">Design · Sep 1, 2025 · by <strong>Muhammad Usman Shahid</strong></p>
+
+      <figure class="post-image">
+        <img src="/assets/sample-thumb.jpg" alt="Logo examples" loading="lazy">
+        <figcaption>Simple logo variations.</figcaption>
+      </figure>
+
+      <div class="post-content">
+        <p>Welcome — this is a sample blog post. Replace this content with your article. Use headings, lists, and images for readability.</p>
+
+        <h2>1. Choose a concept</h2>
+        <p>Start simple. Think about the service or emotion you want to communicate.</p>
+
+        <h2>2. Use a free tool</h2>
+        <p>Tools like vector editors or online logo makers can help — export a clean PNG or SVG for the web.</p>
+
+        <h2>3. Test at small sizes</h2>
+        <p>Your logo should read well on mobile and in thumbnails.</p>
+
+        <hr>
+
+        <p>End of sample post. Write original high-quality content — this helps AdSense approval.</p>
+      </div>
+
+      <!-- AD IN ARTICLE: Replace with AdSense ad unit -->
+      <div class="ad-in-article">
+        <div class="ad-placeholder">Article ad — paste AdSense code here</div>
+      </div>
+
+      <p><a href="/">← Back to home</a></p>
+    </article>
+
+    <aside class="sidebar">
+      <div class="card">
+        <h3>About the author</h3>
+        <p>Muhammad Usman Shahid — I write about online services, design and coding. <a href="/about.html">More →</a></p>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Usman World</p>
+    </div>
+  </footer>
+
+  <script src="/main.js" defer></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

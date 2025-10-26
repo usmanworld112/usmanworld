@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Usman World — Practical guides, tutorials & ideas</title>
+  <meta name="description" content="Usman World: honest, practical blog posts about online services, design, programming and motivation." />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="/styles.css">
+
+  <!-- JSON-LD Organization -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Organization",
+    "name":"Usman World",
+    "url":"https://yourdomain.com",
+    "logo":"https://yourdomain.com/favicon.svg"
+  }
+  </script>
+
+  <!-- AD SENSE: If/when AdSense gives you a verification script, paste it BEFORE </head> -->
+  <!-- Example placeholder:
+  <script data-ad-client="ca-pub-XXXXXXXXXXXX" async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+  -->
+
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand" href="/">Usman World</a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="/">Home</a>
+        <a href="/about.html">About</a>
+        <a href="/privacy.html">Privacy</a>
+        <a href="/contact.html">Contact</a>
+      </nav>
+
+      <button id="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main class="container main-grid" id="content" role="main">
+    <section class="primary-column">
+      <section class="hero">
+        <h1>Usman World</h1>
+        <p class="subtitle">Practical how-tos about online services, logo design, programming and motivation.</p>
+      </section>
+
+      <section id="posts" class="posts-grid" aria-live="polite">
+        <!-- POST CARD EXAMPLE (duplicate per post) -->
+        <article class="post-card">
+          <a class="thumb-link" href="/posts/sample-post.html" aria-hidden="true">
+            <img src="/assets/sample-thumb.jpg" alt="Thumbnail: How to create a simple logo" loading="lazy">
+          </a>
+          <div class="post-body">
+            <h2 class="post-title"><a href="/posts/sample-post.html">How to create a simple logo (step-by-step)</a></h2>
+            <p class="meta">Design · Sep 1, 2025 · by <strong>Muhammad Usman Shahid</strong></p>
+            <p class="excerpt">Beginner-friendly guide to create a clean logo with free tools — practical and simple steps.</p>
+            <a class="read-more" href="/posts/sample-post.html">Read more →</a>
+          </div>
+        </article>
+
+        <!-- Add more posts here as more article blocks -->
+      </section>
+
+      <nav class="pagination" aria-label="Pagination">
+        <!-- Optional pagination -->
+      </nav>
+    </section>
+
+    <aside class="sidebar" role="complementary" aria-label="Sidebar">
+      <div class="card">
+        <h3>About</h3>
+        <p>Usman World — actionable tips on online services, design, programming and motivation. <a href="/about.html">More →</a></p>
+      </div>
+
+      <div class="card">
+        <h3>Search posts</h3>
+        <input id="site-search" type="search" placeholder="Search posts..." aria-label="Search posts">
+      </div>
+
+      <div class="card">
+        <h3>Newsletter</h3>
+        <p>Collect emails later with Mailchimp/ConvertKit. For now, use a contact form to gather inquiries.</p>
+      </div>
+
+      <!-- Example Ad placement: Replace the inner div with your actual AdSense ad code -->
+      <div class="card ad-slot" aria-label="Advertisement">
+        <!-- AD PLACEHOLDER: Replace with actual AdSense snippet provided by Google -->
+        <div class="ad-placeholder">Ad space — paste AdSense unit here</div>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Usman World — All rights reserved.</p>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="/privacy.html">Privacy</a>
+        <a href="/contact.html">Contact</a>
+        <a href="/sitemap.xml">Sitemap</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="/main.js" defer></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
